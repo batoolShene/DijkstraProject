@@ -1,0 +1,257 @@
+50 196
+Washington, 38.8951, -77.0369
+Ottawa, 45.4215, 45.4215
+Mexico City, 19.4326, 19.4326
+Brasília, 15.8267, -15.8267
+Buenos Aires, 34.6037, -34.6037
+London, 51.5074, 51.5074
+Paris, 48.8566, 48.8566
+Berlin, 52.5200, 52.5200
+Rome, 41.9028, 41.9028
+Madrid, 40.4168, 40.4168
+Moscow, 55.7558, 55.7558
+Beijing, 39.9042, 39.9042
+Tokyo, 35.6895, 35.6895
+Seoul, 37.5665, 37.5665
+New Delhi, 28.6139, 28.6139
+Canberra, 35.2809, -35.2809
+Wellington, 41.2865, -41.2865
+Bangkok, 13.7563, 13.7563
+Jakarta, 6.2088, -6.2088
+Kuala Lumpur, 3.1390, 3.1390
+Hanoi, 21.0285, 21.0285
+Manila, 14.5995, 14.5995
+Riyadh, 24.7136, 24.7136
+Tehran, 35.6892, 35.6892
+Baghdad, 33.3152, 33.3152
+Cairo, 30.0444, 30.0444
+Pretoria, 25.7479, -25.7479
+Nairobi, 1.2921, -1.2921
+Accra, 5.6037, 5.6037
+Addis Ababa, 9.0331, 9.0331
+Kampala, 0.3476, 0.3476
+Algiers, 36.7372, 36.7372
+Khartoum, 15.5007, 15.5007
+Lagos, 6.5244, 6.5244
+Tripoli, 32.8872, 32.8872
+Rabat, 34.0209, 34.0209
+Tunis, 36.8065, 36.8065
+Athens, 37.9838, 37.9838
+Ankara, 39.9334, 39.9334
+Bangui, 4.3947, 4.3947
+Brussels, 50.8503, 50.8503
+Vienna, 48.2082, 48.2082
+Stockholm, 59.3293, 59.3293
+Oslo, 59.9139, 59.9139
+Helsinki, 60.1695, 60.1695
+Copenhagen, 55.6761, 55.6761
+Reykjavik, 64.1355, 64.1355
+Havana, 23.1136, 23.1136
+Port-au-Prince, 18.5944, 18.5944
+Santiago, 33.4489, -33.4489
+Lisbon, 38.7223, 38.7223
+Islamabad, 33.6844, 33.6844
+Kathmandu, 27.7172, 27.7172
+Dhaka, 23.8103, 23.8103
+Kabul, 34.5553, 34.5553
+Phnom Penh, 11.5564, 11.5564
+Singapore, 1.3521, 1.3521
+Vientiane, 17.9757, 17.9757
+Warsaw, 52.2297, 52.2297
+Lisbon, 38.7223, 38.7223
+Abu Dhabi, 24.4539, 24.4539
+Beirut, 33.8938, 33.8938
+Amman, 31.9454, 31.9454
+Harare, -17.8292, -17.8292
+Luanda, -8.8390, -8.8390
+Maputo, -25.9692, -25.9692
+Windhoek, -22.5597, -22.5597
+Kigali, -1.9441, -1.9441
+Dar es Salaam, -6.7924, -6.7924
+Mogadishu, 2.0469, 2.0469
+Lusaka, -15.3875, -15.3875
+Dakar, 14.6928, 14.6928
+Abidjan, 5.3600, 5.3600
+
+Washington,Ottawa
+Washington,Mexico City
+Washington,London
+Washington,Paris
+Washington,Berlin
+Washington,Rome
+Washington,Madrid
+Washington,Moscow
+Ottawa,Mexico City
+Ottawa,London
+Ottawa,Paris
+Ottawa,Berlin
+Ottawa,Rome
+Ottawa,Madrid
+Ottawa,Moscow
+Mexico City,Brasília
+Mexico City,Buenos Aires
+Mexico City,Havana
+Mexico City,Santiago
+Mexico City,Lima
+Mexico City,Bogotá
+Brasília,Buenos Aires
+Brasília,Santiago
+Brasília,Lima
+Brasília,Bogotá
+Buenos Aires,Santiago
+Buenos Aires,Lima
+Buenos Aires,Bogotá
+Buenos Aires,Havana
+Buenos Aires,London
+Buenos Aires,Madrid
+Buenos Aires,Paris
+London,Paris
+London,Berlin
+London,Rome
+London,Madrid
+London,Moscow
+London,Brussels
+London,Amsterdam
+Paris,Berlin
+Paris,Rome
+Paris,Madrid
+Paris,Brussels
+Paris,Amsterdam
+Paris,Vienna
+Paris,Stockholm
+Berlin,Rome
+Berlin,Madrid
+Berlin,Brussels
+Berlin,Amsterdam
+Berlin,Vienna
+Berlin,Stockholm
+Berlin,Moscow
+Rome,Madrid
+Rome,Athens
+Rome,Cairo
+Rome,Brussels
+Rome,Vienna
+Rome,Berlin
+Madrid,Lisbon
+Madrid,Rabat
+Madrid,Algiers
+Madrid,Brussels
+Madrid,Vienna
+Madrid,Stockholm
+Madrid,Berlin
+Moscow,Beijing
+Moscow,Tokyo
+Moscow,Helsinki
+Moscow,Oslo
+Moscow,Warsaw
+Moscow,Berlin
+Moscow,Rome
+Beijing,Tokyo
+Beijing,Seoul
+Beijing,Hanoi
+Beijing,Bangkok
+Beijing,Jakarta
+Beijing,New Delhi
+Beijing,Islamabad
+Tokyo,Seoul
+Tokyo,Manila
+Tokyo,Canberra
+Tokyo,Jakarta
+Tokyo,Bangkok
+Tokyo,Beijing
+Seoul,Hanoi
+Seoul,Bangkok
+Seoul,Manila
+Seoul,Beijing
+Seoul,Tokyo
+Seoul,Jakarta
+New Delhi,Islamabad
+New Delhi,Kathmandu
+New Delhi,Dhaka
+New Delhi,Kabul
+New Delhi,Tehran
+New Delhi,Beijing
+New Delhi,Bangkok
+Canberra,Wellington
+Canberra,Jakarta
+Canberra,Bangkok
+Canberra,Tokyo
+Canberra,Manila
+Canberra,Beijing
+Wellington,Jakarta
+Wellington,Bangkok
+Wellington,Canberra
+Wellington,Tokyo
+Wellington,Manila
+Wellington,Beijing
+Bangkok,Jakarta
+Bangkok,Kuala Lumpur
+Bangkok,Phnom Penh
+Bangkok,Hani
+Bangkok,Manila
+Bangkok,New Delhi
+Bangkok,Beijing
+Jakarta,Kuala Lumpur
+Jakarta,Manila
+Jakarta,Bangkok
+Jakarta,Canberra
+Jakarta,Tokyo
+Jakarta,Beijing
+Kuala Lumpur,Manila
+Kuala Lumpur,Hanoi
+Kuala Lumpur,Singapore
+Kuala Lumpur,Jakarta
+Kuala Lumpur,Bangkok
+Kuala Lumpur,Beijing
+Hanoi,Manila
+Hanoi,Vientiane
+Hanoi,Phnom Penh
+Hanoi,Beijing
+Hanoi,Bangkok
+Hanoi,Jakarta
+Manila,Jakarta
+Manila,Singapore
+Manila,Tokyo
+Manila,Bangkok
+Manila,Beijing
+Manila,Canberra
+Riyadh,Tehran
+Riyadh,Baghdad
+Riyadh,Cairo
+Riyadh,Islamabad
+Riyadh,Beirut
+Riyadh,Abu Dhabi
+Tehran,Islamabad
+Tehran,Beirut
+Tehran,Kabul
+Tehran,New Delhi
+Tehran,Riyadh
+Tehran,Beijing
+Baghdad,Tehran
+Baghdad,Riyadh
+Baghdad,Beirut
+Baghdad,Amman
+Baghdad,Beijing
+Baghdad,Islamabad
+Baghdad,Kabul
+Pretoria,Harare
+Pretoria,Luanda
+Pretoria,Maputo
+Pretoria,Windhoek
+Pretoria,Nairobi
+Pretoria,Addis Ababa
+Pretoria,Cairo
+Nairobi,Kigali
+Nairobi,Dar es Salaam
+Nairobi,Mogadishu
+Nairobi,Lusaka
+Nairobi,Accra
+Nairobi,Addis Ababa
+Nairobi,Cairo
+Accra,Dakar
+Accra,Abidjan
+Accra,Lagos
+Accra,Algiers
+Accra,Addis Ababa
+Accra,Kampala
+Accra,Khartoum
